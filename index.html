@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 320px;
+      margin: 40px auto;
+    }
+    input, button {
+      width: 100%;
+      margin: 5px 0;
+      padding: 8px;
+      font-size: 16px;
+    }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+    }
+    #result {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Calculator</h3>
+
+  <input type="text" id="num1" placeholder="First number">
+  <input type="text" id="num2" placeholder="Second number">
+
+  <div class="buttons">
+    <button onclick="calculate('add')">+</button>
+    <button onclick="calculate('subtract')">−</button>
+    <button onclick="calculate('multiply')">×</button>
+    <button onclick="calculate('divide')">÷</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
